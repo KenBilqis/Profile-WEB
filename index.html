@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KEN - Personal Profile</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Comic+Neue:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="floating-element" style="--i:1;"><i class="fas fa-code"></i></div>
+    <div class="floating-element" style="--i:2;"><i class="fas fa-laptop-code"></i></div>
+    <div class="floating-element" style="--i:3;"><i class="fas fa-brain"></i></div>
+    <div class="floating-element" style="--i:4;"><i class="fas fa-rocket"></i></div>
+    <div class="floating-element" style="--i:5;"><i class="fas fa-lightbulb"></i></div>
+
+    <button id="darkModeToggle" class="dark-mode-toggle">
+        <i class="fas fa-moon"></i>
+        <i class="fas fa-sun"></i>
+    </button>
+
+    <div class="container">
+        <header class="profile-header">
+            <div class="profile-container">
+                <div class="profile-image-container">
+                    <div class="profile-border"></div>
+                    <div class="profile-image">
+                        <img src="./assets/fotoprofil.jpeg" alt="Ken Bilqis">
+                        <div class="sparkle sparkle-1"></div>
+                        <div class="sparkle sparkle-2"></div>
+                        <div class="sparkle sparkle-3"></div>
+                    </div>
+                </div>
+                <div class="profile-info">
+                    <h1><span class="wave">👋</span>Ken Bilqis Nuraini</h1>
+                    <h2>Teknik Informatika</h2>
+                    <p>Universitas Mulawarman<span class="university-icon">🎓</span></p>
+                    <div class="status-indicator">
+                        <span class="online-dot"></span>
+                        <span>Online - Siap belajar!</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <section class="about-section">
+                <h2><i class="fas fa-user"></i> Tentang Saya</h2>
+                <div class="about-content">
+                    <p>Mahasiswa Teknik Informatika yang bersemangat dengan minat khusus dalam pengembangan web dan
+                        kecerdasan buatan. Bertujuan untuk menjadi pengembang perangkat lunak yang berkontribusi pada
+                        solusi teknologi inovatif yang dapat meningkatkan kehidupan masyarakat.</p>
+                    <div class="interests">
+                        <span class="interest-tag">Web Development</span>
+                        <span class="interest-tag">AI & Machine Learning</span>
+                        <span class="interest-tag">UI/UX Design</span>
+                        <span class="interest-tag">Open Source</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="personal-details">
+                <h2><i class="fas fa-address-card"></i> Data Diri</h2>
+                <div class="details-grid">
+                    <div class="detail-item">
+                        <div class="icon-container">
+                            <i class="fas fa-id-card"></i>
+                        </div>
+                        <div>
+                            <span class="label">NIM</span>
+                            <span class="value">2409106015</span>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <div class="icon-container">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <span class="label">Tempat & Tanggal Lahir</span>
+                            <span class="value">Samarinda, 7 Januari 2007</span>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <div class="icon-container">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <div>
+                            <span class="label">Alamat</span>
+                            <span class="value">Jl. Sultan Sulaiman, Sambutan</span>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <div class="icon-container">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <span class="label">Email</span>
+                            <a href="mailto:ken.bilqis@email.com" class="value">ken.bilqis@email.com</a>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <div class="icon-container">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <span class="label">Nomor HP</span>
+                            <a href="tel:+6281234567890" class="value">+62 815-4917-4521</a>
+                        </div>
+                    </div>
+                    <div class="detail-item social-links">
+                        <div class="icon-container">
+                            <i class="fas fa-share-alt"></i>
+                        </div>
+                        <div>
+                            <span class="label">Media Sosial</span>
+                            <div class="social-icons">
+                                <a href="https://www.linkedin.com/in/ken-bilqis-nuraini-66a777282/" target="_blank"
+                                    aria-label="LinkedIn" class="social-icon">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                                <a href="https://github.com/KenBilqis" target="_blank" aria-label="GitHub"
+                                    class="social-icon">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="skills-section">
+                <h2><i class="fas fa-star"></i> Keahlian & Prestasi</h2>
+                <div class="skills-container">
+                    <div class="skill-category">
+                        <h3>Programming</h3>
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span>JavaScript</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="bar">
+                                <div class="progress" style="width: 90%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span>Python</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="bar">
+                                <div class="progress" style="width: 85%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span>C++</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="bar">
+                                <div class="progress" style="width: 80%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="achievements">
+                        <div class="achievement-card">
+                            <div class="achievement-icon">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <h3>Juara 1 Lomba Coding</h3>
+                            <p>Universitas Mulawarman, 2024</p>
+                        </div>
+                        <div class="achievement-card">
+                            <div class="achievement-icon">
+                                <i class="fas fa-award"></i>
+                            </div>
+                            <h3>Beasiswa Prestasi</h3>
+                            <p>2024-2028</p>
+                        </div>
+                        <div class="achievement-card">
+                            <div class="achievement-icon">
+                                <i class="fas fa-medal"></i>
+                            </div>
+                            <h3>Pengembang Open Source</h3>
+                            <p>10+ kontribusi</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-content">
+                <p>&copy; 2025 Ken Bilqis Nuraini. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
